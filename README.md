@@ -13,7 +13,7 @@ Carrossel de 8 banners da V5, seções no estilo V4/V6 e troca de tema claro/esc
 | `promac.html` | PROMAC |
 | `formacao.html` | Programas de Formação |
 
-As três páginas têm links entre si. Os demais links abrem o site atual em outra aba.
+A navegação acontece só entre as três páginas. Os demais links (site atual, login, e-mail) não saem do protótipo: mostram o aviso “Este link ainda não tem destino definido no protótipo.”
 
 ## Como abrir
 
